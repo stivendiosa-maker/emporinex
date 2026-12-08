@@ -211,6 +211,7 @@ section{padding-block:56px}
 .plan-box .plan-name{font-size:14px; font-weight:700; color:var(--ink)}
 .plan-box .plan-sub{display:block; font-size:11.5px; color:var(--ink-soft); font-weight:400; margin-top:2px}
 .plan-note{width:100%; margin:0; font-size:11.5px; color:var(--ink-soft)}
+.activation-line{width:100%; margin:2px 0 0; font-family:'JetBrains Mono'; font-size:10.8px; letter-spacing:.02em; color:var(--teal)}
 .trace-steps{display:grid; gap:0; margin-top:22px}
 .trace-step{display:grid; grid-template-columns:34px 1fr; gap:12px; position:relative; padding-bottom:18px}
 .trace-step:not(:last-child)::before{content:""; position:absolute; left:14px; top:31px; bottom:0; border-left:1px solid color-mix(in srgb,var(--blue) 55%,transparent)}
@@ -318,7 +319,7 @@ footer{border-top:1px solid var(--rule); padding-block:40px 48px; margin-top:20p
         <div class="has-drop" tabindex="0">
           <button type="button">Servicios <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5"/></svg></button>
           <div class="dropdown">
-            <a href="#preventive-block">Preventive Block</a>
+            <a href="#watchblock-prevent">WATCHBLOCK_PREVENT</a>
             <a href="#forensic-wallet-tracing">Forensic Wallet Tracing</a>
             <a href="#otras-soluciones">Otras soluciones</a>
           </div>
@@ -410,9 +411,9 @@ footer{border-top:1px solid var(--rule); padding-block:40px 48px; margin-top:20p
     </div>
 
     <div class="feature-strip" style="grid-column:1/-1">
-      <a class="feature-card" href="#preventive-block">
+      <a class="feature-card" href="#watchblock-prevent">
         <div class="ico teal"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6l8-3z" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <div><div class="ttl">Preventive Block</div><div class="sub">Monitoreo preventivo de billeteras</div></div><span class="arrow" aria-hidden="true">→</span>
+        <div><div class="ttl">WATCHBLOCK_PREVENT</div><div class="sub">Vigilancia preventiva en TRON</div></div><span class="arrow" aria-hidden="true">→</span>
       </a>
       <a class="feature-card" href="#forensic-wallet-tracing">
         <div class="ico blue"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21M8 10.5h5M10.5 8v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
@@ -431,49 +432,52 @@ footer{border-top:1px solid var(--rule); padding-block:40px 48px; margin-top:20p
     </div>
 
     <div class="primary-services">
-      <article class="primary-card" id="preventive-block">
-        <div class="product-kicker">Plan Premium · membresía</div>
-        <h3>Preventive Block</h3>
-        <p class="product-description">Monitoreo preventivo de riesgos de bloqueo en billeteras cripto.</p>
-        <p class="product-summary">Muchos bloqueos ocurren por operaciones que, sin saberlo, tuvieron contacto con direcciones vinculadas a fraude o a listas de riesgo. <strong>Preventive Block observa de forma continua las operaciones de tus billeteras</strong> para detectar señales tempranas y avisarte con contexto y recomendaciones, antes de que el riesgo se convierta en un problema.</p>
-        <div class="audience"><span><strong>¿Para quién es?</strong> Personas y empresas que operan con criptoactivos, quieren anticiparse a un bloqueo y necesitan acompañamiento periódico sobre el riesgo de sus operaciones.</span></div>
+      <article class="primary-card" id="watchblock-prevent">
+        <div class="product-kicker">Membresía · vigilancia preventiva en TRON</div>
+        <h3>WATCHBLOCK_PREVENT</h3>
+        <p class="product-description">Vigilancia preventiva de billeteras USDT en la red TRON e informes LA/FT con evidencia on-chain.</p>
+        <p class="product-summary">WatchBlock Prevent vigila eventos públicos de la red TRON vinculados a propuestas multisig que buscan añadir billeteras a la lista restrictiva de USDT. Además, analiza las billeteras registradas y genera informes LA/FT con evidencia on-chain. <strong>No mueve fondos, no firma transacciones y nunca solicita claves privadas ni frases semilla.</strong></p>
+        <div class="audience"><span><strong>¿Para quién es?</strong> Personas y empresas que operan con USDT en la red TRON y necesitan vigilancia preventiva, documentación LA/FT y acompañamiento periódico sobre sus billeteras.</span></div>
         <div class="flow-title">Qué incluye</div>
         <ul class="product-list">
-          <li>Observación y análisis de las operaciones.</li>
-          <li>Aviso oportuno ante señales de riesgo, con contexto y recomendaciones.</li>
-          <li>Seguimiento personalizado e informe semanal de riesgo AML.</li>
-          <li>Recomendaciones de buenas prácticas para el cliente.</li>
+          <li>Vigilancia de propuestas multisig relacionadas con la lista restrictiva de USDT.</li>
+          <li>Aviso oportuno de señales de riesgo, con revisión humana antes de comunicar.</li>
+          <li>Informes LA/FT con evidencia on-chain, hashes completos y hasta 7 capas.</li>
+          <li>Cupo mensual por billetera: hasta 5 informes visibles al cliente.</li>
+          <li>Segunda opinión externa de MistTrack, cuando esté disponible.</li>
         </ul>
         <div class="flow-title">Un ciclo continuo de prevención</div>
-        <div class="preventive-flow" aria-label="Flujo de Preventive Block">
-          <div class="preventive-step"><span class="step-dot">01</span><span>Registro de billeteras para observación</span></div>
-          <div class="preventive-step"><span class="step-dot">02</span><span>Monitoreo y rastreo de operaciones</span></div>
-          <div class="preventive-step"><span class="step-dot">03</span><span>Identificación de señales de riesgo</span></div>
-          <div class="preventive-step"><span class="step-dot">04</span><span>Aviso inmediato y recomendaciones</span></div>
-          <div class="preventive-step"><span class="step-dot">05</span><span>Seguimiento e informe semanal</span></div>
+        <div class="preventive-flow" aria-label="Flujo de WATCHBLOCK_PREVENT">
+          <div class="preventive-step"><span class="step-dot">01</span><span>Registro de billeteras autorizadas</span></div>
+          <div class="preventive-step"><span class="step-dot">02</span><span>Vigilancia de eventos en TRON</span></div>
+          <div class="preventive-step"><span class="step-dot">03</span><span>Detección de señales de riesgo</span></div>
+          <div class="preventive-step"><span class="step-dot">04</span><span>Análisis y generación del informe</span></div>
+          <div class="preventive-step"><span class="step-dot">05</span><span>Revisión humana y entrega</span></div>
         </div>
         <div class="loop-note">↻ El monitoreo continúa mientras la membresía esté activa</div>
 
         <details class="saber-more">
           <summary>Saber más sobre el servicio</summary>
           <div class="saber-body">
-            <p class="scope-note"><strong>Cobertura:</strong> el servicio cubre 2 billeteras por cliente.</p>
-            <p>El servicio se basa en la observación de direcciones públicas y sus operaciones. No accedemos a tus claves, no movemos fondos y no controlamos tus billeteras.</p>
+            <p class="scope-note"><strong>Cobertura:</strong> cada billetera registrada tiene su propio cupo mensual de informes.</p>
+            <p>El servicio observa direcciones públicas y eventos de la red TRON. No mueve fondos, no firma transacciones y no solicita claves privadas, frases semilla, contraseñas ni códigos de seguridad.</p>
             <ul>
-              <li>Detectar señales de riesgo no garantiza que se evite un bloqueo ni que se revierta uno ya existente.</li>
-              <li>El informe semanal resume el riesgo AML de las operaciones observadas.</li>
-              <li>Las alertas se entregan por el canal acordado con el cliente al activar la membresía.</li>
-              <li>La información se usa únicamente para el monitoreo contratado.</li>
+              <li>La vigilancia no garantiza evitar un bloqueo ni recuperar fondos restringidos.</li>
+              <li>Cada informe queda en revisión hasta la aprobación de un analista y se entrega manualmente.</li>
+              <li>Hasta 5 informes visibles al mes por billetera; el sexto es contingencia interna.</li>
+              <li>El análisis on-chain llega hasta 7 capas y 51 nodos; los límites se documentan en cada informe.</li>
+              <li>MistTrack es una segunda opinión externa y no sustituye el análisis propio.</li>
             </ul>
           </div>
         </details>
 
         <div class="plan-box">
-          <div class="plan-name">Plan Premium<span class="plan-sub">Membresía con monitoreo continuo y acompañamiento</span></div>
-          <a class="btn primary" href="#contacto">Solicitar membresía
+          <div class="plan-name">Membresía mensual<span class="plan-sub">Vigilancia continua + informes LA/FT</span></div>
+          <a class="btn primary" href="#contacto">Solicitar activación
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <p class="plan-note">El valor de la membresía se define con un asesor, que confirma el plan, las condiciones y los datos de pago. Recibimos pagos en <strong>USDT por red Tron (TRC-20)</strong> y otros medios acordados.</p>
+          <p class="plan-note">El valor de la membresía se define con un asesor. Recibimos pagos en <strong>USDT por red TRON (TRC-20)</strong> y otros medios acordados.</p>
+          <p class="activation-line">Activación: solicitud → validación de la billetera → pago → alta en la vigilancia → informes.</p>
         </div>
       </article>
 
@@ -688,7 +692,7 @@ footer{border-top:1px solid var(--rule); padding-block:40px 48px; margin-top:20p
           <label class="full">Servicio de interés
             <select name="servicio" required>
               <option value="" selected disabled>Selecciona un servicio</option>
-              <option>Preventive Block</option>
+              <option>WATCHBLOCK_PREVENT</option>
               <option>Forensic Wallet Tracing</option>
               <option>OTC Trading &amp; Global Digital Asset Solutions</option>
               <option>Asesoría Inteligente en Criptoactivos</option>
